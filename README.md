@@ -11,7 +11,7 @@
 *   **Robustness**: Handles low lighting, motion blur, and partial occlusion
 
 ## 🛠️ Tech Stack
-*   **Language**: Python 3.10
+*   **Language**: Python 3.10 , React , FastAPI
 *   **Libraries**: OpenCV 4.5, TensorFlow 2.8, Keras, NumPy
 *   **Hardware**: Tested on NVIDIA GeForce GTX 1070 GPU
 
